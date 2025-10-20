@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.so
+*.egg-info/
+pip-wheel-metadata/
+
+# Envs
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# Jupyter / Dash
+.ipynb_checkpoints/
+.jupyter/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
